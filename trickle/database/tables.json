@@ -1,0 +1,47 @@
+[
+  {
+    "name": "user",
+    "fields": [
+      {
+        "name": "Username",
+        "type": "text",
+        "description": "Usuario para login",
+        "options": null
+      },
+      {
+        "name": "Password",
+        "type": "text",
+        "description": "Contrase\u00f1a del usuario",
+        "options": null
+      },
+      {
+        "name": "Role",
+        "type": "text",
+        "description": "Rol del usuario",
+        "options": [
+          "Usuario",
+          "SuperUsuario",
+          "Administrador"
+        ]
+      },
+      {
+        "name": "Name",
+        "type": "text",
+        "description": "Nombre completo del usuario",
+        "options": null
+      },
+      {
+        "name": "Avatar",
+        "type": "text",
+        "description": "URL del avatar del usuario",
+        "options": null
+      },
+      {
+        "name": "LastLogin",
+        "type": "datetime",
+        "description": "\u00daltima fecha de login",
+        "options": null
+      }
+    ]
+  }
+]
